@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LKM 1", "LKM 1.csproj", "{407DAAE6-CBB0-4C9F-A441-109B10D994E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{407DAAE6-CBB0-4C9F-A441-109B10D994E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{407DAAE6-CBB0-4C9F-A441-109B10D994E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{407DAAE6-CBB0-4C9F-A441-109B10D994E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{407DAAE6-CBB0-4C9F-A441-109B10D994E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {24C3C6EB-CD3E-4115-A8C3-696E1A39354C}
+	EndGlobalSection
+EndGlobal
